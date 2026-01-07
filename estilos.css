@@ -1,0 +1,195 @@
+/* -----------------------------
+   1. FONDO + MEDIA QUERIES
+------------------------------*/
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    font-size: 16px;
+}
+
+@media (max-width: 992px) {
+    body {
+        background-color: #e0e0e0;
+    }
+}
+
+@media (max-width: 576px) {
+    body {
+        background-color: #cce7ff;
+    }
+}
+
+/* -----------------------------
+   2. TEXTO RESPONSIVO
+------------------------------*/
+.texto-responsivo {
+    font-size: 20px;
+    margin: 20px;
+}
+
+@media (max-width: 992px) {
+    .texto-responsivo {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 576px) {
+    .texto-responsivo {
+        font-size: 14px;
+    }
+}
+
+/* -----------------------------
+   3. FLEXBOX - TARJETAS
+------------------------------*/
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    width: 25%;           
+    padding: 20px;
+    border: 1px solid #ccc;
+    text-align: center;
+    box-sizing: border-box;  
+}
+
+@media (max-width: 992px) {
+    .tarjeta {
+        width: 50%;
+    }
+}
+
+@media (max-width: 576px) {
+    .tarjeta {
+        width: 100%;
+    }
+}
+
+/* -----------------------------
+   4. GRID - GALERÍA
+------------------------------*/
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 20px;
+}
+
+.galeria img {
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 992px) {
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* -----------------------------
+   5. UNIDADES RELATIVAS
+------------------------------*/
+.contenedor-relativo {
+    width: 80vw;
+    padding: 2rem;
+    background: white;
+    margin: 20px auto;
+}
+
+.contenedor-relativo h2 {
+    font-size: 2em;
+}
+
+/* -----------------------------
+   6. REM Y EM
+------------------------------*/
+.principal {
+    font-size: 1rem;
+}
+
+.subtitulo {
+    font-size: 1.5em;
+}
+
+/* -----------------------------
+   7. IMAGEN RESPONSIVA
+------------------------------*/
+.imagen-responsive img {
+    width: 100%;
+    height: auto;
+}
+
+/* -----------------------------
+   8. TARJETA CON IMAGEN
+------------------------------*/
+.tarjeta-imagen {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    background: white;
+    margin: 20px;
+}
+
+.tarjeta-imagen img {
+    width: 200px;
+    height: auto;
+}
+
+@media (max-width: 576px) {
+    .tarjeta-imagen {
+        flex-direction: column;
+    }
+
+    .tarjeta-imagen img {
+        width: 100%;
+    }
+}
+
+/* -----------------------------
+   9. ESTRUCTURA GENERAL
+------------------------------*/
+header, footer {
+    background: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+}
+
+/* -----------------------------
+   10. PERFIL RESPONSIVO
+------------------------------*/
+.perfil {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background: white;
+}
+
+.perfil img {
+    width: 150px;
+    border-radius: 50%;
+}
+
+@media (max-width: 576px) {
+    .perfil {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .perfil img {
+        margin: auto;
+    }
+}
